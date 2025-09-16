@@ -87,13 +87,13 @@
                     <thead>
                         <tr>
                             <th>ID</th>
-                            <th>Codigo</th>
+                            <th>Nit</th>
                             <th>Nombres</th>
                             <th>Apellidos</th>
                             <th>Direccion</th>
                             <th>Telefono</th>
                             <th>Nacimiento</th>
-                            <th>Puesto</th>
+                            
                         </tr>    
                     </thead>
                     </table
